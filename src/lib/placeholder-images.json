@@ -1,0 +1,112 @@
+{
+  "placeholderImages": [
+    {
+      "id": "restaurant-1",
+      "description": "A cozy Thai restaurant with wooden tables",
+      "imageUrl": "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0aGFpJTIwcmVzdGF1cmFudHxlbnwwfHx8fDE3Njk4Mjk4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thai restaurant"
+    },
+    {
+      "id": "restaurant-2",
+      "description": "A modern Italian pizzeria with a brick oven",
+      "imageUrl": "https://images.unsplash.com/photo-1682264788192-9abdec90c425?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpdGFsaWFuJTIwcGl6emF8ZW58MHx8fHwxNzY5ODYwMzAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "italian pizza"
+    },
+    {
+      "id": "restaurant-3",
+      "description": "A minimalist Japanese sushi bar",
+      "imageUrl": "https://images.unsplash.com/photo-1648141294171-de1980517238?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXNoaSUyMGJhcnxlbnwwfHx8fDE3Njk4MzUxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi bar"
+    },
+    {
+      "id": "restaurant-4",
+      "description": "A bright and airy cafe serving healthy salads",
+      "imageUrl": "https://images.unsplash.com/photo-1670437664511-1f4e3442aa68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzYWxhZCUyMGNhZmV8ZW58MHx8fHwxNzY5ODYzNjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salad cafe"
+    },
+    {
+      "id": "restaurant-5",
+      "description": "A modern cafe with minimalist decor",
+      "imageUrl": "https://images.unsplash.com/photo-1559925393-8be0ec4767c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBjYWZlfGVufDB8fHx8MTc3MDAwMDAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern cafe"
+    },
+    {
+      "id": "menu-item-1",
+      "description": "A plate of Pad Thai with shrimp and peanuts",
+      "imageUrl": "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2OTkxNjQzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pad thai"
+    },
+    {
+      "id": "menu-item-2",
+      "description": "A bowl of green curry with chicken and rice",
+      "imageUrl": "https://images.unsplash.com/photo-1594756202469-9ff9799b2e4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmVlbiUyMGN1cnJ5fGVufDB8fHx8MTc2OTkyODA1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green curry"
+    },
+    {
+      "id": "menu-item-3",
+      "description": "A classic Margherita pizza with fresh basil",
+      "imageUrl": "https://images.unsplash.com/photo-1627626775846-122b778965ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFyZ2hlcml0YSUyMHBpenphfGVufDB8fHx8MTc2OTg4NTc4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "menu-item-4",
+      "description": "A plate of spaghetti carbonara",
+      "imageUrl": "https://images.unsplash.com/photo-1588013273468-315fd88ea34c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGFnaGV0dGklMjBjYXJib25hcmF8ZW58MHx8fHwxNzY5ODUyNjQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaghetti carbonara"
+    },
+    {
+      "id": "menu-item-5",
+      "description": "A platter of assorted sushi rolls",
+      "imageUrl": "https://images.unsplash.com/photo-1663334038419-71e6f82e333f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdXNoaSUyMHBsYXR0ZXJ8ZW58MHx8fHwxNzY5ODg4MDc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "menu-item-6",
+      "description": "A bowl of ramen with pork and a soft-boiled egg",
+      "imageUrl": "https://images.unsplash.com/photo-1766871138961-908ba932bd47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0b25rb3RzdSUyMHJhbWVufGVufDB8fHx8MTc2OTg2MTQ0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tonkotsu ramen"
+    },
+    {
+      "id": "menu-item-7",
+      "description": "A fresh quinoa salad with avocado and mixed greens",
+      "imageUrl": "https://images.unsplash.com/photo-1505576633757-0ac1084af824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxxdWlub2ElMjBzYWxhZHxlbnwwfHx8fDE3Njk4NzI3NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quinoa salad"
+    },
+    {
+      "id": "menu-item-8",
+      "description": "A grilled chicken and vegetable wrap",
+      "imageUrl": "https://images.unsplash.com/photo-1666819604634-98dd67634148?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlja2VuJTIwd3JhcHxlbnwwfHx8fDE3Njk5MjgwNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken wrap"
+    },
+    {
+      "id": "menu-item-9",
+      "description": "A cup of black americano coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1511920183353-3c9c93dae237?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbWVyaWNhbm8lMjBjb2ZmZWV8ZW58MHx8fHwxNzcwMDAwMDAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "americano coffee"
+    },
+    {
+      "id": "menu-item-10",
+      "description": "A freshly baked butter croissant on a plate",
+      "imageUrl": "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcm9pc3NhbnR8ZW58MHx8fHwxNzcwMDAwMDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "croissant"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "A person smiling",
+      "imageUrl": "https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc2OTkxNDkwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "A person looking thoughtful",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njk4OTY1NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "A person laughing",
+      "imageUrl": "https://images.unsplash.com/photo-1610130382919-6329aec8b18d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwbGF1Z2hpbmd8ZW58MHx8fHwxNzY5OTIyNjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person laughing"
+    }
+  ]
+}
